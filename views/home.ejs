@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Listdekh</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/print.css" />
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/navfoot.css" />
+  <link rel="stylesheet" href="/stylehome.css" />
+  <link rel="stylesheet" href="/contact.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="/stylehome.css"/>
+</head>
+<body class="bs-body-color">
+    <%- include('includes/navbar.ejs') %>
+
+  <section class="hero">
+    <b><h1>Jai Logic</h1></b>
+    <h1>Welcome to College Predictor</h1>
+    <p>Predict your dream college (IITs, NITs, IIITs, GFTIs & other State Colleges) based on your rank!</p>
+   <div class="container my-3">
+  <div class="row justify-content-center gap-2">
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 text-center">
+      <a href="/listdekh" class="btn btn-primary btn-lg w-100">JOSSA</a>
+    </div>
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 text-center">
+      <a href="/csablistdekh" class="btn btn-primary btn-lg w-100">CSAB</a>
+    </div>
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 text-center">
+      <a href="/upcolleges" class="btn btn-primary btn-lg w-100">AKTU</a>
+    </div>
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 text-center">
+      <a href="/Universities" class="btn btn-primary btn-lg w-100">Colleges</a>
+    </div>
+  </div>
+</div>
+  </section>
+  <section>
+    <div class="list-group">
+      <a href="https://jeeadv.ac.in/" class="list-group-item list-group-item-action active" aria-current="true">
+        <div class="d-flex w-100 justify-content-between" >
+          <h5 class="mb-1">	Online Registration for JEE (Advanced) 2025 for JEE Main 2025 Qualified Candidates</h5>
+        </div>
+      </a>
+      <a href="https://g26.tcsion.com/OnlineAssessment/index.html?32044@@M216" class="list-group-item list-group-item-action">
+        <div class="d-flex w-100 justify-content-between">
+          <h5 class="mb-1">Practice Tests for JEE (Advanced) 2025</h5>
+          <small class="text-body-secondary">Practice Tests for Paper-1 and Paper-2 are available now</small>
+        </div>
+      </a>
+      <a href="#" class="list-group-item list-group-item-action">
+        <div class="d-flex w-100 justify-content-between">
+          <h5 class="mb-1">JEE Advanced 2025 will be held on Sunday.</h5>
+        </div>
+        <small class="text-body-secondary">
+          <b>Sunday, May 18, 2025
+            Paper 1: 09:00-12:00 IST
+            Paper 2: 14:30-17:30 IST</b>
+        </small>
+      </a>
+      <a href="https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041920.pdf" class="list-group-item list-group-item-action">
+        <div class="d-flex w-100 justify-content-between">
+          <h5 class="mb-1"> Declaration of the Result/NTA Scores for the Joint Entrance Examination</h5>
+        </div>
+        <small class="text-body-secondary"><a href="https://examinationservices.nic.in/resultservices/JEEMAIN2025S2P1/Login"  type="button" class="btn">Check Your Result</a></small>
+      </a>
+    </div>
+  </section>
+
+  <section class="about">
+    <h2>About Our Website</h2>
+    <p>
+      Our College Predictor is a smart, intuitive tool designed to help students determine the most likely colleges they can get into based on their Joint Entrance Examination Rank. We use the latest cutoff trends, opening and closing ranks from official sources for IITs, NITs, IIITs, and GFTIs to provide accurate predictions and guidance.
+    
+    </p>
+  </section>
+  <div id="footer1">
+    <%- include('includes/footer.ejs') %>
+  </div>
+</body>
+<script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"></script>
+</html>

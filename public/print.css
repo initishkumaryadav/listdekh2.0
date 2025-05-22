@@ -1,0 +1,33 @@
+  .college-list-container {
+            margin: 20px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .instruction {
+            color: #666;
+            font-style: italic;
+        }
+        .college-card {
+            margin-bottom: 15px;
+            position: relative;
+        }
+        .list-number {
+            position: absolute;
+            left: -25px;
+            top: 15px;
+            background: #0d6efd;
+            color: white;
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        .action-buttons {
+            margin-top: 10px;
+        }
+        
+        

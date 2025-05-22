@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Listdekh | Print</title>
+  <link rel="stylesheet" href="/printPage.css"/>
+</head>
+<body>
+    <button onclick="window.print()" class="print-btn">🖨️ Print Page</button>
+    <div class="watermark">लिस्टDEKH</div>
+
+  <div class="container">
+    <h1>Finalized College List</h1>
+    <ol id="collegeList">
+      <% finalList.forEach((item) => { %>
+        <li class="college-item">
+          <h3><%= item.Institute %></h3>
+          <p><strong>Academic Program:</strong> <%= item.AcademicProgram %></p>
+        </li>
+      <% }) %>
+    </ol>
+  </div>
+</body>
+</html>

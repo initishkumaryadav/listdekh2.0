@@ -1,0 +1,79 @@
+#foot{
+    text-align: center;
+    font-size: 0.9em;
+    color: #666;
+}
+
+#foot{
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+#foot:hover {
+    text-decoration: none !important;
+}
+.navbar{
+    height: 5rem;
+    background-color: white;
+    border-radius:2px;
+}
+.fa-compass{
+    color:#ff385c;
+}
+.nav-link{
+    color: #070707 !important;
+}
+.main-footer{
+    height: 3rem;
+    border: #222222;
+}
+.f-socials{
+    padding-top: 0.3rem;
+}
+.f-socials,.f-company,.f-info{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    margin: 0.2rem;
+}
+.fa-brands,.f-info-in{
+    margin: 0.3rem;
+}
+.f-info-in{
+    text-decoration: none;
+    color: #222222;
+}
+.f-info-in:hover{
+    text-decoration:underline;
+}
+#footer1{
+    text-align: center;
+    font-size: 0.9em;
+    color: #666;
+    color: var(--primary-color);
+    text-decoration: none;
+
+}
+#footer1:hover {
+    text-decoration: none !important;
+}
+.cards{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+/* Add this to your navbar CSS */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000; /* Ensures navbar stays above other content */
+    width: 100%;
+  }
+  .soc{
+    display: flex;
+    flex-wrap: wrap;       /* Allows wrapping on smaller screens */
+    gap: 8rem;              /* Responsive gap between elements */
+    justify-content: center; /* Optional: center items horizontally */
+  }
+  

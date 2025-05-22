@@ -1,0 +1,45 @@
+<form method="POST" action="/<%=college%>" class="container mt-4">
+    <div class="row gx-3 gy-3 align-items-end">
+      <!-- Category Dropdown -->
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <label for="categorySel" class="form-label">Category:</label>
+        <select name="category" id="categorySel" class="form-select" required>
+          <option value="">--Select Category--</option>
+          <option value="OPEN" <%= category === "OPEN" ? "selected" : "" %>>General</option>
+          <option value="OBC-NCL" <%= category === "OBC-NCL" ? "selected" : "" %>>OBC-NCL</option>
+          <option value="EWS" <%= category === "EWS" ? "selected" : "" %>>EWS</option>
+          <option value="SC" <%= category === "SC" ? "selected" : "" %>>SC</option>
+          <option value="ST" <%= category === "ST" ? "selected" : "" %>>ST</option>
+          <option value="OPEN (PwD)" <%= category === "OPEN (PwD)" ? "selected" : "" %>>General (PwD)</option>
+          <option value="OBC (PwD)" <%= category === "OBC (PwD)" ? "selected" : "" %>>OBC-NCL (PwD)</option>
+          <option value="EWS (PwD)" <%= category === "EWS (PwD)" ? "selected" : "" %>>EWS (PwD)</option>
+          <option value="SC (PwD)" <%= category === "SC (PwD)" ? "selected" : "" %>>SC (PwD)</option>
+          <option value="ST (PwD)" <%= category === "ST (PwD)" ? "selected" : "" %>>ST (PwD)</option>
+        </select>
+      </div>
+  
+      <!-- Gender Dropdown -->
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <label for="genderSel" class="form-label">Gender:</label>
+        <select name="gender" id="genderSel" class="form-select" required>
+          <option value="">--Select Gender--</option>
+          <option value="Gender-Neutral" <%= gender === "Gender-Neutral" ? "selected" : "" %>>Male</option>
+          <option value="Female-only (including Supernumerary)" <%= gender === "Female-only (including Supernumerary)" ? "selected" : "" %>>Female-only (including Supernumerary)</option>
+        </select>
+      </div>
+  
+      <!-- Rank Input -->
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <label for="adv-rank" id="advRankLabel" class="form-label">Enter Your Rank (CRL):</label>
+        <input id="adv-rank" type="number" name="advRank" min="1" max="999999" placeholder="Enter your rank" class="form-control" value="<%= advRank || '' %>" required />
+      </div>
+  
+      <!-- Submit Button -->
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <button type="submit" class="btn btn-primary w-100 mt-2 mt-md-0">Submit</button>
+      </div>
+  
+    </div>
+  </form>
+  
+  
