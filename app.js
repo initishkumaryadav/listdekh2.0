@@ -34,6 +34,7 @@ main()
 async function main(){
   await mongoose.connect(mongoURI);
 }
+app.get("/", (req, res) => res.render("home"));
 app.get("/home", (req, res) => res.render("home"));
 app.get("/colleges", (req, res) => res.render("colleges"));
 app.get("/Universities", (req, res) => res.render("Universities"));
